@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Electric wall glow */
+@keyframes electric {
+
+  0%,
+  100% {
+    box-shadow: 0 0 6px #6366f1;
+  }
+
+  50% {
+    box-shadow: 0 0 18px #a78bfa;
+  }
+}
+
+/* Pacman pulse */
+@keyframes chomp {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.15);
+  }
+}
+
+.animate-electric {
+  animation: electric 1.2s infinite;
+}
+
+.animate-chomp {
+  animation: chomp 0.3s infinite;
+}
